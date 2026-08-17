@@ -1,0 +1,11 @@
+# dsh-ava-bridge bundle patch layer.
+# Inserts the plugin row by package name so Node module resolution finds it
+# once the bundle is installed into the profile.
+- insert:
+  - id: ava-browser-bridge
+    name: dsh-ava-bridge
+    config:
+      host: 127.0.0.1
+      port: 19826
+      commandTimeout: 120000
+      autoStart: true
